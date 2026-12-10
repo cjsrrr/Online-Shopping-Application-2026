@@ -26,4 +26,4 @@ Software Development Team
 
 Project Goal
 
-To provide a user-friendly and secure online shopping experience
+To provide a user-friendly and secure online shopping experience.
