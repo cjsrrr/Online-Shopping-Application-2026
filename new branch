@@ -1,0 +1,15 @@
+User Registration Module
+
+Features
+
+1. New user account creation.
+2. Name, email and password input.
+3. Email validation.
+4. Password security.
+5. User login authentication.
+6. Error messages for invalid details.
+7. Successful registration confirmation.
+
+Objective
+
+To allow new customers to create accounts and securely access the Online Shopping Application.
